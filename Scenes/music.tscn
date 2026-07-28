@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bp1ktfhuispdt"]
+
+[ext_resource type="AudioStream" uid="uid://dfrdvkjv6vico" path="res://Assets/brackeys_platformer_assets/music/time_for_adventure.mp3" id="1_fbmny"]
+
+[node name="Music" type="AudioStreamPlayer2D" unique_id=458474505]
+stream = ExtResource("1_fbmny")
+autoplay = true
+bus = &"Music"
