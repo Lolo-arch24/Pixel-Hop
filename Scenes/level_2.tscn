@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://cnllvu5etttmr"]
 
 [ext_resource type="Texture2D" uid="uid://cfl5r2h6ucmwg" path="res://Assets/brackeys_platformer_assets/sprites/world_tileset.png" id="1_12fag"]
+[ext_resource type="Script" uid="uid://b6qliofdxlg41" path="res://Scripts/game_manager2.gd" id="1_055b2"]
 [ext_resource type="PackedScene" uid="uid://cub57d6kh5bx2" path="res://Scenes/platform.tscn" id="2_1q6tm"]
+[ext_resource type="FontFile" uid="uid://che12ry1h5h2q" path="res://Assets/brackeys_platformer_assets/fonts/PixelOperator8-Bold.ttf" id="2_2mgoq"]
 [ext_resource type="PackedScene" uid="uid://vlnmr3smytjq" path="res://Scenes/player.tscn" id="3_v36qu"]
 [ext_resource type="PackedScene" uid="uid://brgrti2cpayk8" path="res://Scenes/killzone.tscn" id="4_1q6tm"]
 [ext_resource type="PackedScene" uid="uid://eau72dje880d" path="res://Scenes/coin.tscn" id="5_v36qu"]
@@ -220,6 +222,23 @@ _data = {
 
 [node name="Level 2" type="Node2D" unique_id=1346024678]
 
+[node name="GameManager" type="Node" parent="." unique_id=911904944]
+unique_name_in_owner = true
+script = ExtResource("1_055b2")
+
+[node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1531361870]
+offset_left = 1385.0
+offset_top = 105.0
+offset_right = 1575.0
+offset_bottom = 142.0
+theme_override_colors/font_color = Color(0.011764706, 0.14901961, 0.34901962, 1)
+theme_override_fonts/font = ExtResource("2_2mgoq")
+theme_override_font_sizes/font_size = 8
+text = "You collected
+ x coins."
+horizontal_alignment = 1
+autowrap_mode = 2
+
 [node name="TileMap" type="TileMap" parent="." unique_id=929117804]
 position = Vector2(3, 0)
 tile_set = SubResource("TileSet_5h11f")
@@ -285,8 +304,10 @@ position = Vector2(806, 230)
 libraries/ = SubResource("AnimationLibrary_uhnj4")
 autoplay = &"move"
 
-[node name="Slime" parent="." unique_id=1107799397 instance=ExtResource("6_cggpd")]
-position = Vector2(509, 169)
+[node name="Slimes" type="Node" parent="." unique_id=928918858]
 
-[node name="Slime2" parent="." unique_id=1731727904 instance=ExtResource("6_cggpd")]
+[node name="Slime" parent="Slimes" unique_id=1107799397 instance=ExtResource("6_cggpd")]
+position = Vector2(510, 174)
+
+[node name="Slime2" parent="Slimes" unique_id=1731727904 instance=ExtResource("6_cggpd")]
 position = Vector2(1117, 255)
