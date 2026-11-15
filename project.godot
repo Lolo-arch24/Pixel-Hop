@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Pixel Hop"
-run/main_scene="uid://vb14ju1dgsw5"
+run/main_scene="uid://bie3w3v6uyq3d"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

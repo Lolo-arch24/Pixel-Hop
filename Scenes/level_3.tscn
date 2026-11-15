@@ -235,6 +235,7 @@ offset_right = 2630.0
 offset_bottom = 143.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_5e78q")
+theme_override_font_sizes/font_size = 8
 text = "You collected
 x coins."
 horizontal_alignment = 1
@@ -292,22 +293,22 @@ position = Vector2(647, 156)
 position = Vector2(550, 155)
 
 [node name="Coin6" parent="Coins" unique_id=255326247 instance=ExtResource("6_qf6rc")]
-position = Vector2(1206, 170)
+position = Vector2(1216, 168)
 
 [node name="Coin5" parent="Coins" unique_id=1294361247 instance=ExtResource("6_qf6rc")]
-position = Vector2(1159, 186)
+position = Vector2(1168, 184)
 
 [node name="Coin4" parent="Coins" unique_id=479316198 instance=ExtResource("6_qf6rc")]
-position = Vector2(1127, 154)
+position = Vector2(1136, 152)
 
 [node name="Coin3" parent="Coins" unique_id=1946920836 instance=ExtResource("6_qf6rc")]
-position = Vector2(1081, 154)
+position = Vector2(1088, 152)
 
 [node name="Coin2" parent="Coins" unique_id=130093243 instance=ExtResource("6_qf6rc")]
-position = Vector2(1047, 170)
+position = Vector2(1056, 168)
 
 [node name="Coin" parent="Coins" unique_id=1553635091 instance=ExtResource("6_qf6rc")]
-position = Vector2(1015, 187)
+position = Vector2(1024, 184)
 
 [node name="Labels" type="Node" parent="." unique_id=2000972590]
 
@@ -327,10 +328,10 @@ horizontal_alignment = 1
 
 [node name="Label2" type="Label" parent="Labels" unique_id=1858793757]
 offset_left = 2664.0
-offset_top = 112.0
+offset_top = 120.0
 offset_right = 2762.0
-offset_bottom = 136.0
+offset_bottom = 144.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_5e78q")
-theme_override_font_sizes/font_size = 11
+theme_override_font_sizes/font_size = 8
 text = "You Won!!!"
