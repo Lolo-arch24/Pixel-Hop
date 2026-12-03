@@ -4,6 +4,7 @@ A 2d, pixel art platformer game.
 Pixel Hop (a beginner project) is a 2d, pixel art platformer game made with godot. In this game, you'd have to jump obstacles and dodge enemies to pass all levels.
 
 ## This game has
+ - Three levels 
  - enemies
  - moving platforms
  - and, um, that's it :^)
